@@ -37,7 +37,7 @@ def main():
 
     status = data.get("message", "NERC morning summary")
     brief = data.get("brief", "")
-    changes = data.get("changes", [])
+    changes = data.get("changes", []) + data.get("other_changes", [])
     details = []
     for item in changes[:MAX_EMAIL_CHANGES]:
         details.append(
@@ -46,7 +46,7 @@ def main():
             f"  Current:  {item.get('new') or '(blank)'}"
         )
     if len(changes) > MAX_EMAIL_CHANGES:
-        details.append(f"...and {len(changes)-MAX_EMAIL_CHANGES} additional tracked changes. See the Control Room for detail.")
+        details.append(f"...and {len(changes)-MAX_EMAIL_CHANGES} additional listed changes. See the Control Room for detail.")
 
     subject = f"[BPU NERC Control Room] {status} - {today:%Y-%m-%d}"
     body = brief + (("\n\n" + "\n\n".join(details)) if details else "")

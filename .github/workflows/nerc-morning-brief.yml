@@ -1,34 +1,13 @@
-name: NERC Morning Brief
+name: NERC Morning Brief (retired)
 
 on:
-  schedule:
-    - cron: "0 13 * * *"
   workflow_dispatch: {}
 
 permissions:
   contents: read
 
-concurrency:
-  group: nerc-morning-brief
-  cancel-in-progress: false
-
 jobs:
-  send:
+  retired:
     runs-on: ubuntu-latest
     steps:
-      - name: Check out repo
-        uses: actions/checkout@v4
-        with:
-          ref: main
-
-      - name: Set up Python
-        uses: actions/setup-python@v6
-        with:
-          python-version: "3.11"
-
-      - name: Send 8 AM NERC Morning Brief
-        env:
-          GMAIL_USER: ${{ secrets.GMAIL_USER }}
-          GMAIL_PASS: ${{ secrets.GMAIL_PASS }}
-          RECIPIENTS: ${{ secrets.RECIPIENTS }}
-        run: python send_morning_brief.py
+      - run: echo "Use Regulatory Tracking Station for the combined daily scan and email."
