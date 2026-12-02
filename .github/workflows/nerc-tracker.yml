@@ -2,8 +2,8 @@ name: Regulatory Tracking Station
 
 on:
   schedule:
-    - cron: "43 12 * * *"
-    - cron: "43 13 * * *"
+    - cron: "0 11 * * *"
+    - cron: "0 12 * * *"
   workflow_dispatch: {}
 
 permissions:
@@ -35,7 +35,7 @@ jobs:
           from pathlib import Path
           from zoneinfo import ZoneInfo
           now = datetime.now(ZoneInfo("America/Chicago"))
-          expected = "43 12 * * *" if now.dst().total_seconds() else "43 13 * * *"
+          expected = "0 11 * * *" if now.dst().total_seconds() else "0 12 * * *"
           marker = Path("state/nerc-email-date.txt")
           sent = marker.exists() and marker.read_text().strip() == now.date().isoformat()
           allowed = os.environ["EVENT"] == "workflow_dispatch" or os.environ["CRON"] == expected
