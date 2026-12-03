@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
   "status": "ok",
-  "message": "No tracked changes",
-  "checked_at": "2026-12-02T06:47:41.933544+00:00",
-  "checked_at_display": "Dec 02, 2026 12:47 AM",
+  "message": "Tracked changes detected",
+  "checked_at": "2026-12-03T21:52:55.607700+00:00",
+  "checked_at_display": "Dec 03, 2026 03:52 PM",
   "source_url": "https://www.nerc.com/globalassets/align-reports/one-stop-shop.xlsx",
   "baseline": false,
   "summary": {
@@ -16,15 +16,40 @@
     ],
     "sheets_checked": 1,
     "records_reviewed": 667,
-    "cells_reviewed": 7451,
-    "tracked_changes": 0,
+    "cells_reviewed": 7452,
+    "tracked_changes": 2,
     "other_changes": 0,
     "high": 0,
-    "moderate": 0,
-    "informational": 0
+    "moderate": 1,
+    "informational": 1
   },
-  "brief": "No semantic record changes were detected in the NERC workbook.",
-  "changes": [],
+  "brief": "2 changes affect BPU-tracked standards (0 high priority, 1 moderate). 0 additional changes were outside the tracked-standard list.",
+  "changes": [
+    {
+      "standard": "PRC-006",
+      "family": "PRC",
+      "sheet": "One Stop Shop",
+      "field": "Filing Date of Standard",
+      "old": "",
+      "new": "2026-11-24T00:00:00",
+      "type": "added",
+      "tracked": true,
+      "source_row": 500,
+      "severity": "informational"
+    },
+    {
+      "standard": "PRC-006",
+      "family": "PRC",
+      "sheet": "One Stop Shop",
+      "field": "Status",
+      "old": "Pending Regulatory Filing",
+      "new": "Filed and Pending Regulatory Approval",
+      "type": "modified",
+      "tracked": true,
+      "source_row": 500,
+      "severity": "moderate"
+    }
+  ],
   "other_changes": [],
   "changes_truncated": false,
   "standards": [
@@ -312,11 +337,11 @@
       "standard": "PRC-006",
       "family": "PRC",
       "record_count": 13,
-      "changes": 0,
+      "changes": 2,
       "high": 0,
-      "moderate": 0,
-      "informational": 0,
-      "status": "normal"
+      "moderate": 1,
+      "informational": 1,
+      "status": "changed"
     },
     {
       "standard": "PRC-008",
@@ -560,7 +585,7 @@
       "code": "PRC",
       "name": "Protection & Control",
       "standards": 18,
-      "changes": 0,
+      "changes": 2,
       "high": 0
     },
     {
@@ -594,6 +619,13 @@
     }
   ],
   "history": [
+    {
+      "date": "Dec 03, 2026 03:52 PM CT",
+      "tracked_changes": 2,
+      "other_changes": 0,
+      "high": 0,
+      "status_text": "Tracked changes detected"
+    },
     {
       "date": "Dec 02, 2026 12:47 AM CT",
       "tracked_changes": 0,
@@ -897,13 +929,6 @@
     },
     {
       "date": "Oct 19, 2026 11:25 AM CT",
-      "tracked_changes": 0,
-      "other_changes": 0,
-      "high": 0,
-      "status_text": "No tracked changes"
-    },
-    {
-      "date": "Oct 18, 2026 08:11 AM CT",
       "tracked_changes": 0,
       "other_changes": 0,
       "high": 0,

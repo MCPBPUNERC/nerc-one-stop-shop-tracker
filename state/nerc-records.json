@@ -12635,11 +12635,12 @@
       "family": "PRC",
       "tracked": true,
       "fields": {
-        "Status": "Pending Regulatory Filing",
+        "Status": "Filed and Pending Regulatory Approval",
         "Standard Number": "PRC-006-NPCC-3",
         "Standard Title": "Automatic Underfrequency Load Shedding",
         "Purpose": "The NPCC Automatic Underfrequency Load Shedding (UFLS) regional Reliability Standard establishes more stringent and specific NPCC UFLS program requirements than the NERC continent-wide PRC-006 standard. The program is designed such that declining frequency is arrested and recovered in accordance with established NPCC performance requirements stipulated in this document.",
         "Board Adopted Date": "2026-10-08T00:00:00",
+        "Filing Date of Standard": "2026-11-24T00:00:00",
         "Implementation Plan": "Implementation Plan",
         "Project Page": "NPCC",
         "Technical Rationale": "Technical Rationale"
