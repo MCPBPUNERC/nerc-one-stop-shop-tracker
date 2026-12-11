@@ -2,8 +2,8 @@
   "schema_version": 2,
   "status": "ok",
   "message": "No tracked changes",
-  "checked_at": "2026-12-10T02:29:01.229104+00:00",
-  "checked_at_display": "Dec 09, 2026 08:29 PM",
+  "checked_at": "2026-12-11T05:23:02.971199+00:00",
+  "checked_at_display": "Dec 10, 2026 11:23 PM",
   "source_url": "https://www.nerc.com/globalassets/align-reports/one-stop-shop.xlsx",
   "baseline": false,
   "summary": {
@@ -18,14 +18,27 @@
     "records_reviewed": 667,
     "cells_reviewed": 7452,
     "tracked_changes": 0,
-    "other_changes": 0,
+    "other_changes": 1,
     "high": 0,
     "moderate": 0,
     "informational": 0
   },
-  "brief": "No semantic record changes were detected in the NERC workbook.",
+  "brief": "No changes were detected in BPU's tracked standards. 1 changes were detected elsewhere in the NERC workbook.",
   "changes": [],
-  "other_changes": [],
+  "other_changes": [
+    {
+      "standard": "BAL-007",
+      "family": "BAL",
+      "sheet": "One Stop Shop",
+      "field": "Public Notes",
+      "old": "Filing/Order Docket No. RD25-5-000 Replaced by BAL-007-1 - Errata",
+      "new": "Filing/Order Docket No. RD25-5-000 Replaced by BAL-007-1.1 - Errata",
+      "type": "modified",
+      "tracked": false,
+      "source_row": 43,
+      "severity": "info"
+    }
+  ],
   "changes_truncated": false,
   "standards": [
     {
@@ -595,6 +608,13 @@
   ],
   "history": [
     {
+      "date": "Dec 10, 2026 11:23 PM CT",
+      "tracked_changes": 0,
+      "other_changes": 1,
+      "high": 0,
+      "status_text": "No tracked changes"
+    },
+    {
       "date": "Dec 09, 2026 08:29 PM CT",
       "tracked_changes": 0,
       "other_changes": 0,
@@ -897,13 +917,6 @@
     },
     {
       "date": "Oct 26, 2026 11:04 AM CT",
-      "tracked_changes": 0,
-      "other_changes": 0,
-      "high": 0,
-      "status_text": "No tracked changes"
-    },
-    {
-      "date": "Oct 25, 2026 08:40 AM CT",
       "tracked_changes": 0,
       "other_changes": 0,
       "high": 0,
