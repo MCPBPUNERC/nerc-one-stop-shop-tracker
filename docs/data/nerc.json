@@ -2,8 +2,8 @@
   "schema_version": 2,
   "status": "ok",
   "message": "No tracked changes",
-  "checked_at": "2026-12-12T05:12:25.321156+00:00",
-  "checked_at_display": "Dec 11, 2026 11:12 PM",
+  "checked_at": "2026-12-13T03:58:13.017806+00:00",
+  "checked_at_display": "Dec 12, 2026 09:58 PM",
   "source_url": "https://www.nerc.com/globalassets/align-reports/one-stop-shop.xlsx",
   "baseline": false,
   "summary": {
@@ -595,6 +595,13 @@
   ],
   "history": [
     {
+      "date": "Dec 12, 2026 09:58 PM CT",
+      "tracked_changes": 0,
+      "other_changes": 0,
+      "high": 0,
+      "status_text": "No tracked changes"
+    },
+    {
       "date": "Dec 11, 2026 11:12 PM CT",
       "tracked_changes": 0,
       "other_changes": 0,
@@ -900,13 +907,6 @@
       "tracked_changes": 2,
       "other_changes": 2,
       "high": 0,
-      "status_text": "Tracked changes detected"
-    },
-    {
-      "date": "Oct 27, 2026 10:17 AM CT",
-      "tracked_changes": 2,
-      "other_changes": 0,
-      "high": 1,
       "status_text": "Tracked changes detected"
     }
   ],
