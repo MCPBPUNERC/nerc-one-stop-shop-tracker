@@ -2,8 +2,8 @@
   "schema_version": 2,
   "status": "ok",
   "message": "No tracked changes",
-  "checked_at": "2026-12-15T09:33:41.829634+00:00",
-  "checked_at_display": "Dec 15, 2026 03:33 AM",
+  "checked_at": "2026-12-16T20:49:25.937917+00:00",
+  "checked_at_display": "Dec 16, 2026 02:49 PM",
   "source_url": "https://www.nerc.com/globalassets/align-reports/one-stop-shop.xlsx",
   "baseline": false,
   "summary": {
@@ -18,27 +18,14 @@
     "records_reviewed": 667,
     "cells_reviewed": 7453,
     "tracked_changes": 0,
-    "other_changes": 1,
+    "other_changes": 0,
     "high": 0,
     "moderate": 0,
     "informational": 0
   },
-  "brief": "No changes were detected in BPU's tracked standards. 1 changes were detected elsewhere in the NERC workbook.",
+  "brief": "No semantic record changes were detected in the NERC workbook.",
   "changes": [],
-  "other_changes": [
-    {
-      "standard": "BAL-007",
-      "family": "BAL",
-      "sheet": "One Stop Shop",
-      "field": "Board Adopted Date",
-      "old": "",
-      "new": "2024-12-10T00:00:00",
-      "type": "added",
-      "tracked": false,
-      "source_row": 44,
-      "severity": "info"
-    }
-  ],
+  "other_changes": [],
   "changes_truncated": false,
   "standards": [
     {
@@ -608,6 +595,13 @@
   ],
   "history": [
     {
+      "date": "Dec 16, 2026 02:49 PM CT",
+      "tracked_changes": 0,
+      "other_changes": 0,
+      "high": 0,
+      "status_text": "No tracked changes"
+    },
+    {
       "date": "Dec 15, 2026 03:33 AM CT",
       "tracked_changes": 0,
       "other_changes": 1,
@@ -910,13 +904,6 @@
     },
     {
       "date": "Oct 31, 2026 10:15 AM CT",
-      "tracked_changes": 0,
-      "other_changes": 0,
-      "high": 0,
-      "status_text": "No tracked changes"
-    },
-    {
-      "date": "Oct 30, 2026 10:50 AM CT",
       "tracked_changes": 0,
       "other_changes": 0,
       "high": 0,
